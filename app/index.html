@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#153d37"><title>Skills Atlas</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="apple-touch-icon" href="./apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="Skills Atlas"><link rel="stylesheet" href="./studio.css"></head><body>
+<header><div class="wordmark"><img src="./icon-192.png" alt="" width="34" height="34">Skills Atlas</div><div class="views" role="group" aria-label="View"><button type="button" data-view-button="list">List</button><button type="button" data-view-button="wheel">Circle</button></div>
+<div class="all-progress"><span id="globalCount"></span><progress id="globalMeter" aria-label="Overall progress"></progress></div>
+<details id="dataMenu"><summary>Backup</summary><div><button type="button" id="exportProgress">Export progress</button><button type="button" id="importProgress">Import progress</button><p>Saves statuses, dates and notes to a file. Importing adds to what you have.</p></div></details>
+<input type="file" id="importFile" accept="application/json,.json" aria-label="Progress file" hidden></header>
+<main><nav aria-label="Roadmap sectors"><h2>Roadmap</h2><div id="sectors"></div><div class="legend"><span class="badge Gold">Gold</span> Learn first<span class="badge Silver">Silver</span> Build depth<span class="badge Bronze">Bronze</span> Specialize</div></nav>
+<section id="route" aria-label="Sector roadmap"><div id="sectionHead"></div><div id="timeline"></div></section>
+<section id="stage" aria-label="Circular map"><svg id="wheel" role="group" aria-label="Skills map. Use plus and minus to zoom, arrows to move, zero to see everything." tabindex="0"><g id="world"></g></svg>
+<div class="zoom"><button type="button" id="zoomIn" aria-label="Zoom in">+</button><button type="button" id="zoomOut" aria-label="Zoom out">−</button><button type="button" id="zoomFit">Whole circle</button></div>
+<div class="key"><div><i class="tier-Gold"></i><b>Gold</b> learn first</div><div><i class="tier-Silver"></i><b>Silver</b> build depth</div><div><i class="tier-Bronze"></i><b>Bronze</b> specialize</div><div><span><i class="k-learning"></i>Learning</span><span><i class="k-learned">✓</i>Learned</span></div></div></section>
+<aside id="panel" aria-label="Selected topic"></aside></main>
+<div id="update" role="status" hidden>A new version is ready.<button type="button" id="updateNow">Update</button></div>
+<div id="feedback" role="status" aria-live="polite"></div>
+<script defer src="./catalog.js"></script><script defer src="./atlas.js"></script><script defer src="./wheel.js"></script><script defer src="./studio.js"></script></body></html>
